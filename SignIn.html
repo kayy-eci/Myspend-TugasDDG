@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign In to MySpend</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    class="bg-[#2dbe8a] min-h-screen flex items-center justify-center px-4 py-10"
+  >
+    <!-- Main container for the sign-in page -->
+    <div
+      class="w-full max-w-4xl rounded-2xl overflow-hidden shadow-2xl flex flex-col md:flex-row"
+      style="min-height: 440px"
+    >
+      <!-- Left side: the sign-in form -->
+      <section
+        class="bg-white w-full md:w-[52%] px-10 py-12 flex flex-col justify-center"
+      >
+        <h1 class="text-3xl font-bold text-gray-900 mb-1">Welcome Back!</h1>
+        <p class="text-sm text-gray-500 mb-7">Track your finances with ease</p>
+
+        <!-- Sign-in form -->
+        <form class="space-y-5">
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1"
+              >Email</label
+            >
+            <input
+              type="email"
+              placeholder="your@email.com"
+              class="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm text-gray-700 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#2dbe8a] focus:border-transparent transition"
+            />
+          </div>
+
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1"
+              >Password</label
+            >
+            <input
+              type="password"
+              placeholder="Enter your password"
+              class="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm text-gray-700 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#2dbe8a] focus:border-transparent transition"
+            />
+          </div>
+
+          <button
+            type="submit"
+            class="w-full bg-[#2dbe8a] hover:bg-[#27aa7a] text-white font-semibold py-3 rounded-lg text-sm transition-colors duration-200"
+          >
+            Sign In to MySpend
+          </button>
+        </form>
+
+        <!-- Social login options -->
+        <div class="mt-5">
+          <p class="text-center text-xs text-gray-400 mb-3">or continue with</p>
+          <div class="flex gap-3">
+            <button
+              class="flex-1 flex items-center justify-center gap-2 border border-gray-200 rounded-lg py-2.5 text-sm font-semibold text-gray-700 hover:bg-gray-50 transition"
+            >
+              <img src="./asset/gugel.svg" alt="Google" class="w-4 h-4" />
+              <span>Continue with Google</span>
+            </button>
+            <button
+              class="flex-1 flex items-center justify-center gap-2 border border-gray-200 rounded-lg py-2.5 text-sm font-semibold text-gray-700 hover:bg-gray-50 transition"
+            >
+              <img src="./asset/facebook.svg" alt="Facebook" class="w-4 h-4" />
+              <span>Continue with Facebook</span>
+            </button>
+          </div>
+        </div>
+
+        <p class="text-center text-sm text-gray-500 mt-6">
+          Don't have an account?
+          <a
+            href="Register.html"
+            class="text-[#2dbe8a] font-semibold hover:underline"
+            >Sign Up here</a
+          >
+        </p>
+      </section>
+
+      <!-- Right side: promo image -->
+      <section class="hidden md:flex md:w-[48%] relative overflow-hidden">
+        <img src="./asset/login.png" alt="Login Promo" class="object-cover" />
+      </section>
+    </div>
+  </body>
+</html>
